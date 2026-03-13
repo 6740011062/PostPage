@@ -87,7 +87,6 @@ export default function PostsClientComplete() {
     <div className="min-h-screen bg-slate-50 py-12 px-4 sm:px-6">
       <div className="max-w-3xl mx-auto">
 
-        {/* Main Form Card */}
         <div className="bg-white shadow-[0_20px_50px_rgba(0,0,0,0.05)] rounded-[2rem] overflow-hidden border border-slate-100 mb-12">
           <div className="bg-indigo-600 px-8 py-10 text-white relative">
             <div className="relative z-10 text-center">
@@ -96,7 +95,7 @@ export default function PostsClientComplete() {
               </h2>
               <p className="text-indigo-100/80 mt-2 font-light">Share your thoughts and inspire others</p>
             </div>
-            {/* Decorative circles */}
+   
             <div className="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-indigo-500 rounded-full opacity-20"></div>
           </div>
 
@@ -164,7 +163,6 @@ export default function PostsClientComplete() {
           </div>
         </div>
 
-        {/* Feed Section */}
         <div className="space-y-6">
           <div className="flex items-center gap-4 mb-8">
             <h3 className="text-2xl font-black text-slate-800 italic uppercase tracking-tighter">The Feed</h3>
